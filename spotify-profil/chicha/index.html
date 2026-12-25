@@ -387,7 +387,21 @@ function texts() {
 function copy(btn, text) {
   const old = btn.dataset.o ||= btn.textContent;
   const show = t => { btn.textContent = t; clearTimeout(btn.tm); btn.tm = setTimeout(() => btn.textContent = old, 1800); };
-  (navigator.clipboard?.writeText(text) ?? Promise.reject()).then(() => show('Kopyalandı')).catch(() => show('Basılı tutup kopyala'));
+  (navigator.clipboard?.writeText(text) ?? Promise.reject()).catch(() => { if (!oldCopy(text)) throw 0; })
+    .then(() => show('Kopyalandı')).catch(() => {
+      // İkisi de olmazsa metni seçili bırak, sanatçı elle kopyalasın.
+      const el = btn.parentElement.querySelector('[data-t]');
+      if (el) getSelection().selectAllChildren(el);
+      show('Seçtik, kopyala');
+    });
+}
+// Uygulama içi tarayıcılar yeni kopyalama yöntemini reddedebiliyor.
+function oldCopy(text) {
+  const x = document.createElement('textarea');
+  x.value = text; x.readOnly = true; x.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+  document.body.append(x); x.select(); x.setSelectionRange(0, text.length);
+  let ok = false; try { ok = document.execCommand('copy'); } catch {}
+  x.remove(); return ok;
 }
 function live() {
   const t = texts();
