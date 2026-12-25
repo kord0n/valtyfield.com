@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Chicha, Spotify profilini al | VALTYFIELD</title>
+<meta name="description" content="Chicha için adım adım Spotify sanatçı profili rehberi.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff5b4a">
+<link rel="canonical" href="https://valtyfield.com/spotify-profil/chicha/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff5b4a'/%3E%3Cg transform='rotate(24 32 32)'%3E%3Cpath fill='%2326070d' d='M23 32h18l-4 32H27z'/%3E%3Ccircle cx='32' cy='21' r='14' fill='%23fff'/%3E%3Crect x='20' y='31' width='24' height='6' rx='2' fill='%23ffe04a'/%3E%3C/g%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="VALTYFIELD">
+<meta property="og:title" content="Chicha, Spotify profilini alalım">
+<meta property="og:description" content="Nereye basacağını ekran ekran gösteriyoruz. Spotify hesabının e-postası yanında olsun.">
+<meta property="og:url" content="https://valtyfield.com/spotify-profil/chicha/">
+<meta property="og:image" content="https://valtyfield.com/spotify-profil/onizleme.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<style>
+:root{color-scheme:light dark;
+--field:light-dark(#ff5b4a,#8a1722);
+--bg:light-dark(#ffffff,#1b0a0e);--ink:light-dark(#26070d,#ffecea);--soft:light-dark(#6d4a50,#d3aeb0);
+--tint:light-dark(#ffe6ea,#34151c);--line:light-dark(#e3c3c9,#5c2d37);
+--btn:light-dark(#26070d,#ffe04a);--btnink:light-dark(#ffffff,#26070d);
+--bad:light-dark(#b3141f,#ff9d92);--yellow:#ffe04a}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{height:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:17px/1.5 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.06;font-weight:800;font-stretch:112%;margin:0 0 14px;text-wrap:balance;outline:0}
+h2{font-size:21px;line-height:1.25;font-weight:700;margin:34px 0 8px}
+p{margin:0 0 14px;max-width:60ch}
+a{color:inherit;text-underline-offset:3px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid light-dark(#8a1722,#ffb3a8);outline-offset:2px}
+
+/* Kulis kartı */
+aside{background:var(--field);padding:0 24px}
+.hang{position:sticky;top:0;display:grid;justify-items:center;padding-bottom:32px}
+.strap{width:120px;height:92px;display:block}
+.pass{width:min(100%,372px);background:#fff;color:#26070d;border-radius:20px;overflow:hidden;box-shadow:10px 14px 0 rgb(38 7 13/.22);transform:rotate(-2deg);position:relative}
+.art{display:block;width:100%;height:230px}
+.who{padding:16px 18px 8px}
+.who b{display:block;font-weight:900;font-stretch:112%;line-height:1.02;font-size:42px}
+.who span{font-size:14px;color:#6d4a50}
+.slots{list-style:none;margin:0;padding:6px 10px 16px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
+.slots button{width:100%;min-height:60px;border:0;background:none;border-radius:12px;padding:6px 0;font-size:12px;line-height:1.2;color:#26070d;cursor:pointer;display:grid;justify-items:center;gap:4px}
+.slots i{width:28px;height:28px;border-radius:50%;border:2px dashed #b98e96;display:grid;place-items:center}
+.slots svg{width:16px;height:16px;opacity:0}
+.slots .now{background:var(--yellow);font-weight:700}
+.slots .now i{border:2px solid #26070d}
+.slots .ok i{border:2px solid #c5172a;background:#c5172a;transform:rotate(-10deg)}
+.slots .ok svg{opacity:1}
+.full{position:absolute;top:18px;right:14px;border:4px solid #c5172a;color:#c5172a;background:#fff;border-radius:10px;padding:4px 12px;font-weight:900;font-size:22px;transform:rotate(-8deg)}
+
+/* Adımlar */
+main{padding:clamp(24px,5vw,60px) clamp(16px,5vw,72px) 32px;max-width:800px;width:100%}
+#inapp{background:var(--yellow);color:#26070d;border-radius:14px;padding:14px 16px;margin-bottom:22px}
+#inapp p{margin:0 0 10px}
+label{font-weight:700}
+.f{margin:22px 0}
+.f small,.hint{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+.f input{display:block;width:100%;min-height:52px;margin-top:8px;padding:10px 14px;font-size:17px;border:2px solid var(--line);border-radius:12px;background:var(--bg)}
+.f input:focus{border-color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 12px}
+.two .f{margin:8px 0}
+ol.do{margin:0 0 8px;padding:0;list-style:none;counter-reset:n}
+ol.do>li{counter-increment:n;position:relative;padding:18px 0 20px 46px;border-top:1px solid var(--line)}
+ol.do>li::before{content:counter(n);position:absolute;left:0;top:15px;width:32px;height:32px;border-radius:50%;background:var(--tint);display:grid;place-items:center;font-weight:800;font-size:16px}
+ol.do p{margin:0 0 8px}
+ol.do p:last-child{margin:0}
+.copy{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--tint);border-radius:12px;padding:10px 10px 10px 14px;margin:10px 0}
+.copy span{white-space:pre-line;overflow-wrap:anywhere;font-size:16px;font-weight:600}
+.warn{font-weight:600;color:var(--bad)}
+.b{display:inline-grid;place-items:center;min-height:50px;padding:10px 22px;border-radius:12px;border:2px solid var(--ink);background:none;font-weight:700;text-decoration:none;cursor:pointer;text-align:center}
+.copy .b{min-height:46px;padding:8px 16px;font-size:16px;background:var(--bg)}
+.b.p{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
+.b.go{background:var(--yellow);color:#26070d;border-color:#26070d;font-size:19px;min-height:60px;width:100%;margin:6px 0 20px}
+.when{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:20px 0 0}
+.when div{background:var(--tint);padding:14px}
+.when div:first-child{border-radius:14px 0 0 14px;background:var(--yellow);color:#26070d}
+.when div:last-child{border-radius:0 14px 14px 0}
+.when b{display:block}
+.when span{font-size:15px;line-height:1.35;display:block}
+.days{font-size:clamp(38px,7vw,64px);line-height:1;font-weight:900;font-stretch:112%;margin:6px 0 16px}
+.note{background:var(--tint);border-radius:14px;padding:16px 18px;margin:20px 0}
+.note p:last-child{margin:0}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;align-items:center}
+nav .p{flex:1 1 200px;min-height:58px;font-size:18px}
+#need{flex-basis:100%;margin:0;color:var(--bad);font-weight:600}
+.lnk{border:0;background:none;padding:10px 0;min-height:44px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{padding:13px 0;font-weight:600;cursor:pointer;min-height:48px}
+details p{padding-left:18px}
+#help{margin-top:36px}
+footer{margin-top:36px;font-size:14px;color:var(--soft)}
+
+/* Spotify ekranlarının küçük çizimleri */
+.shot{margin:12px 0 4px;background:#121212;color:#fff;border:1px solid #3a3a3a;border-radius:14px;padding:16px;font-size:14px;line-height:1.35;cursor:default;user-select:none}
+.shot .t{font-weight:800;font-size:16px;margin-bottom:12px}
+.shot .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.shot .cards>div{border:1px solid #444;border-radius:4px;padding:14px 8px;display:grid;justify-items:center;gap:8px;text-align:center;font-weight:700}
+.shot .dot{width:40px;height:40px;border-radius:50%;background:#555}
+.shot .in{border:1px solid #8a8a8a;border-radius:4px;padding:9px 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shot .res{background:#242424;padding:10px;display:flex;gap:10px;align-items:center;font-weight:700}
+.shot .res .dot{width:28px;height:28px}
+.shot dl{margin:0;display:grid;gap:10px}
+.shot dt{font-size:12px;font-weight:700;margin-bottom:4px}
+.shot dd{margin:0}
+.shot .off{color:#9a9a9a}
+.shot .bar{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.shot .pill{display:inline-block;border-radius:99px;padding:9px 18px;font-weight:700;background:#5a2cff;white-space:nowrap}
+.shot .pill.o{background:none;border:1px solid #999}
+.shot.w{background:#fff;color:#1b1b1b;border-color:#d5d5d5}
+.shot.w .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-top:1px solid #e2e2e2;font-weight:700}
+.shot.w .sel{border:1px solid #777;border-radius:4px;padding:8px 10px;white-space:nowrap}
+.shot.w .off{color:#777;font-weight:400}
+.hit{outline:3px solid var(--yellow);outline-offset:3px}
+.shot.w .hit{outline-color:#ff5b4a}
+
+@media(max-width:899px){
+body{display:block}
+aside{padding:0 16px}
+.hang{position:static;padding-bottom:18px}
+.strap{height:22px;width:70px}
+.pass{width:100%;max-width:640px;transform:rotate(-.6deg);box-shadow:5px 7px 0 rgb(38 7 13/.22)}
+.art{height:112px}
+.who{padding:12px 16px 2px}
+.who b{font-size:32px}
+.slots{padding:4px 6px 10px}
+body:not([data-s=basla]) .art{display:none}
+body:not([data-s=basla]) .who{display:flex;align-items:baseline;gap:10px}
+body:not([data-s=basla]) .who b{font-size:22px}
+.full{top:8px;right:10px;font-size:16px;padding:3px 9px;border-width:3px}
+main{margin:auto}
+}
+@media(max-width:480px){
+.when{grid-template-columns:minmax(0,1fr)}.when div,.when div:first-child,.when div:last-child{border-radius:10px;padding:9px 14px;display:grid;grid-template-columns:104px 1fr;align-items:baseline}
+ol.do>li{padding-left:0}
+ol.do>li>p:first-child{padding:3px 0 0 44px;min-height:32px}
+}
+@media(prefers-reduced-motion:no-preference){.slots i{transition:transform .25s,background .25s}}
+</style>
+</head>
+<body data-s="basla">
+
+<aside>
+  <div class="hang">
+    <svg class="strap" viewBox="0 0 120 92" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M18 0H42L70 92H50Z" fill="#26070d"/><path d="M78 0H102L70 92H50Z" fill="#5a1220"/>
+    </svg>
+    <div class="pass">
+      <svg class="art" viewBox="0 0 300 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><clipPath id="hd"><circle cx="150" cy="82" r="50"/></clipPath>
+        <clipPath id="bd"><path d="M122 138H178L168 262H132Z"/></clipPath></defs>
+        <path fill="#ffb9c8" d="M0 0H300V230H0Z"/>
+        <path fill="#ffe04a" d="M40 0H150L300 230H20Z"/>
+        <path fill="#fff" opacity=".55" d="M80 0H128L210 230H70Z"/>
+        <path fill="#c5172a" d="M0 196Q75 172 150 192T300 184V230H0Z"/>
+        <g transform="rotate(24 150 120)">
+          <path fill="#26070d" d="M122 138H178L168 262H132Z"/>
+          <path clip-path="url(#bd)" fill="#5a1220" d="M122 130H140L146 270H122Z"/>
+          <circle cx="150" cy="82" r="50" fill="#e9dbe0"/>
+          <g clip-path="url(#hd)">
+            <path fill="#b795a0" d="M170 20Q196 90 150 140H220V20Z"/>
+            <g stroke="#26070d" stroke-width="2.5" opacity=".5" fill="none">
+              <path d="M96 52H204M96 68H204M96 84H204M96 100H204M96 116H204M110 30V134M126 30V134M142 30V134M158 30V134M174 30V134M190 30V134"/></g>
+            <path stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" d="M112 84Q114 54 138 44"/>
+          </g>
+          <rect x="112" y="122" width="76" height="20" rx="6" fill="#c5172a"/>
+          <rect x="143" y="162" width="14" height="26" rx="7" fill="#ffe04a"/>
+        </g>
+      </svg>
+      <div class="who"><b>Chicha</b><span>VALTYFIELD</span></div>
+      <ul class="slots" id="slots"></ul>
+      <div class="full" id="full" hidden>Tam erişim</div>
+    </div>
+  </div>
+</aside>
+
+<main>
+  <div id="inapp" hidden><p><b>Bu sayfayı tarayıcında aç.</b> Uygulamanın içinde Spotify girişi takılabilir. Linki kopyala, Safari ya da Chrome’a yapıştır.</p><button class="b" type="button" data-copy="page">Linki kopyala</button></div>
+
+  <section data-step="basla">
+    <h1 tabindex="-1">Chicha, Spotify profilini alalım</h1>
+    <p>“beyaz” yayında ve Spotify senin adına bir sanatçı profili açtı. Fotoğrafını koymak ve kaç kişinin dinlediğini görmek için bu profili kendi hesabına bağla. Nereye basacağını ekran ekran göstereceğiz.</p>
+    <div class="when">
+      <div><b>Bugün</b><span>Başvuruyu gönderirsin</span></div>
+      <div><b>Birkaç gün</b><span>Spotify inceler, sen beklersin</span></div>
+      <div><b>Onay gelince</b><span>Bizi ekler, fotoğrafını ve biyografini koyarsın</span></div>
+    </div>
+    <div class="f"><label for="email">Spotify hesabının e-postası</label><small>Müzik dinlediğin kişisel hesap. Yazdığın adres bu telefonda ya da bilgisayarda kalır, bize gelmez.</small>
+      <input id="email" data-k="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="ornek@gmail.com"></div>
+  </section>
+
+  <section data-step="instagram" hidden>
+    <h1 tabindex="-1">Instagram biyografine adını ve e-postanı ekle</h1>
+    <p>Spotify profilin senin olduğunu Instagram hesabından anlayacak. Başvuru formu, orada adının ve e-postanın görünmesini istiyor.</p>
+    <ol class="do">
+      <li><p><b>Bu metni kopyala</b></p>
+        <div class="copy"><span data-t="bio"></span><button class="b" type="button" data-copy="bio">Kopyala</button></div></li>
+      <li><p><b>Instagram’da Profili düzenle, sonra Biyografi’ye dokun</b></p>
+        <p><a href="https://www.instagram.com/thisis.chicha/" target="_blank" rel="noopener">@thisis.chicha hesabını aç</a></p></li>
+      <li><p><b>Yapıştır ve kaydet</b></p>
+        <p>Şu anki biyografin kalabilir, altına ekle. Sığmazsa eski yazını şimdilik kısalt.</p></li>
+    </ol>
+    <p class="hint">Onay gelene kadar hesabın herkese açık kalsın. Sonra e-postanı biyografinden silebilirsin.</p>
+  </section>
+
+  <section data-step="basvuru" hidden>
+    <h1 tabindex="-1">Başvuruyu gönder</h1>
+    <p>Spotify yeni sekmede açılır. Bu sayfa burada bekler, takıldıkça dönüp bak.</p>
+    <a class="b go" href="https://artists.spotify.com/c/tr/team/access/artist" target="_blank" rel="noopener">Spotify başvurusunu aç</a>
+    <ol class="do">
+      <li><p><b>Kendi Spotify hesabınla giriş yap</b></p>
+        <p><span data-t="email"></span> adresinin hesabı. Google, Apple ya da Facebook ile giriyorsan o düğmeyi kullan.</p></li>
+      <li><p><b>“Sanatçı ekibi”ne bas</b></p>
+        <p>Bu ekran çıkmazsa sonrakine geç.</p>
+        <div class="shot" aria-hidden="true"><div class="t">Hangi ekibe erişmek istiyorsun?</div><div class="cards"><div class="hit"><span class="dot"></span>Sanatçı ekibi</div><div><span class="dot" style="background:#b0299a"></span>Plak şirketi ekibi</div></div></div></li>
+      <li><p><b>Bu kodu kopyala, arama kutusuna yapıştır, çıkan Chicha’ya bas</b></p>
+        <div class="copy"><span data-t="uri"></span><button class="b" type="button" data-copy="uri">Kopyala</button></div>
+        <p class="warn">Adını yazma, bu kodu yapıştır. İsimle aranınca başka Chicha’lar da çıkıyor.</p>
+        <div class="shot" aria-hidden="true"><div class="t">Hangi sanatçı ekibine erişmek istiyorsun?</div><div class="in" data-t="uri"></div><div class="res hit"><span class="dot"></span>Chicha</div></div></li>
+      <li><p><b>Formu aynen böyle doldur</b></p>
+        <p>En alttaki kutu için Instagram linkini kopyala:</p>
+        <div class="copy"><span data-t="ig"></span><button class="b" type="button" data-copy="ig">Kopyala</button></div>
+        <div class="shot" aria-hidden="true"><div class="t">Chicha için ekip oluştur</div><dl>
+          <div><dt>Fatura Ülkesi *</dt><dd class="in">Türkiye</dd></div>
+          <div><dt>Oturum açan hesap</dt><dd class="in off" data-t="email"></dd></div>
+          <div><dt>Title *</dt><dd class="in">Sanatçı</dd></div>
+          <div><dt>Şirket (isteğe bağlı)</dt><dd class="in">VALTYFIELD</dd></div>
+          <div><dt>Erişim seviyesi</dt><dd class="in off">Yönetici (değişmiyor)</dd></div>
+          <div><dt>Sanatçı web sitesinin bağlantısı</dt><dd class="in" data-t="ig"></dd></div></dl></div>
+        <p class="hint">Başka bir ülkede yaşıyorsan Fatura Ülkesi’nde orayı seç.</p></li>
+      <li><p><b>Sağ alttaki “Gönder”e bas</b></p>
+        <p>Bir kez göndermen yeterli.</p></li>
+    </ol>
+  </section>
+
+  <section data-step="onay" hidden>
+    <h1 tabindex="-1">Şimdi sıra Spotify’da</h1>
+    <p class="days" id="days"></p>
+    <p>Başvuruları elle inceliyorlar, onay birkaç gün sürebilir. Bu sırada yeni başvuru gönderme, Instagram biyografini de değiştirme.</p>
+    <a class="b go" href="https://artists.spotify.com/" target="_blank" rel="noopener">Açıldı mı, bak</a>
+    <ol class="do">
+      <li><p><b>Chicha’nın paneli açılıyorsa onaylandın</b></p><p>Bu sayfaya dönüp aşağıdaki düğmeye bas.</p></li>
+      <li><p><b>Açılmıyorsa bir iki gün sonra yeniden bak</b></p><p>Unutmamak için <a id="cal" target="_blank" rel="noopener">Google Takvim’ine hatırlatma ekle</a>.</p></li>
+    </ol>
+  </section>
+
+  <section data-step="davet" hidden>
+    <h1 tabindex="-1">Bizi ekibine ekle</h1>
+    <p>Kapak görselini, linklerini ve yeni şarkılarının Spotify editörlerine önerilmesini biz halledelim. Ekibin yöneticisi yine sen olursun. Bu adım bilgisayarda daha rahat.</p>
+    <a class="b go" href="https://manage.spotify.com/tr/teams" target="_blank" rel="noopener">Ekip sayfanı aç</a>
+    <ol class="do">
+      <li><p><b>Listede Chicha’ya, sonra “Davet Et”e bas</b></p>
+        <div class="shot w" aria-hidden="true"><div class="bar"><div class="t" style="margin:0">Ekip üyeleri</div><span class="pill hit" style="color:#fff">Davet Et</span></div></div></li>
+      <li><p><b>E-posta kutusuna bu adresi yapıştır, “İleri”ye bas</b></p>
+        <div class="copy"><span data-t="label"></span><button class="b" type="button" data-copy="label">Kopyala</button></div>
+        <p>Diğer alanlara dokunma.</p></li>
+      <li><p><b>“No access” yazan ilk kutuyu “Düzenleyici” yap</b></p>
+        <p class="warn">Bunu atlama. “No access” kalırsa davet işe yaramaz.</p>
+        <div class="shot w" aria-hidden="true"><div class="t">Uygulama erişim seviyelerini ayarla</div>
+          <div class="row"><span>Spotify for Artists</span><span class="sel hit">Düzenleyici ▾</span></div>
+          <div class="row off"><span>Spotify Assets</span><span class="sel">No access ▾</span></div></div></li>
+      <li><p><b>Sağ alttaki “Davet Et”e bas</b></p></li>
+    </ol>
+  </section>
+
+  <section data-step="profil" hidden>
+    <h1 tabindex="-1">Fotoğrafını ve biyografini ekle</h1>
+    <h2>Fotoğraf</h2>
+    <p>En az 750 × 750 piksel, JPEG ya da PNG. Üzerinde yazı ya da logo olmasın.</p>
+    <a class="b go" data-href="photo" target="_blank" rel="noopener">Fotoğraf sayfasını aç</a>
+    <ol class="do">
+      <li><p><b>“Avatar görseli” altındaki “Güncelle”ye bas, fotoğrafını seç</b></p>
+        <div class="shot" aria-hidden="true"><div class="bar" style="justify-content:flex-start"><span class="dot" style="width:56px;height:56px;flex:none"></span><div><div style="font-weight:800;margin-bottom:10px">Avatar görseli</div><span class="pill o hit">Güncelle</span></div></div></div></li>
+      <li><p><b>Sağ üstteki “Kaydet”e bas</b></p></li>
+    </ol>
+    <h2>Biyografi</h2>
+    <p>İki boşluğu doldur, metin hazır olsun. İstersen kendi cümlelerini de ekle.</p>
+    <div class="two">
+      <div class="f"><label for="city">Şehrin</label><input id="city" data-k="city" autocomplete="off" maxlength="40" placeholder="İstanbul"></div>
+      <div class="f"><label for="genre">Müzik türün</label><input id="genre" data-k="genre" autocomplete="off" maxlength="40" placeholder="rap"></div>
+    </div>
+    <div class="copy"><span data-t="about"></span><button class="b" type="button" data-copy="about">Kopyala</button></div>
+    <a class="b go" data-href="about" target="_blank" rel="noopener">Biyografi sayfasını aç</a>
+    <ol class="do">
+      <li><p><b>“Biyografi” başlığının yanındaki kaleme bas</b></p><p>Sayfayı biraz aşağı kaydırman gerekir.</p></li>
+      <li><p><b>Metni yapıştır ve kaydet</b></p></li>
+    </ol>
+  </section>
+
+  <section data-step="tamam" hidden>
+    <h1 tabindex="-1">Bitti, profil senin</h1>
+    <p>Davetin bize e-postayla gelir. Kapak görselini ve linklerini biz ekleriz, senin yapman gereken başka bir şey yok.</p>
+    <p>Dinlenme sayılarına Spotify for Artists uygulamasından ya da <a href="https://artists.spotify.com/" target="_blank" rel="noopener">artists.spotify.com</a> adresinden bakabilirsin. Instagram biyografindeki e-postanı artık silebilirsin.</p>
+  </section>
+
+  <nav aria-label="Adımlar arasında gezinme">
+    <p id="need" role="alert" hidden></p>
+    <button class="b" id="back" type="button">Geri</button>
+    <button class="b p" id="next" type="button"></button>
+    <button class="lnk" id="skip" type="button" hidden>Beklemeden panelim açıldı</button>
+  </nav>
+
+  <div id="help"><h2 id="helph">Ekranda farklı bir şey mi var?</h2><div id="faq"></div></div>
+
+  <footer>
+    <p>Bu rehberi VALTYFIELD hazırladı, Spotify’a ait değildir. Şifreni ve giriş kodlarını kimseyle paylaşma, biz de istemeyiz.</p>
+    <button class="lnk" type="button" id="reset">Baştan başla</button>
+  </footer>
+</main>
+
+<script>
+{
+// Sanatçıya özel bilgiler
+const ARTIST = { name: 'Chicha', id: '5WWHOR9I4EHVuhmiXPIRpO', ig: 'https://www.instagram.com/thisis.chicha', song: 'beyaz', date: '25 Aralık 2026' };
+const LABEL = { name: 'VALTYFIELD', email: 'valtyfield@gmail.com' };
+const PAGE = 'https://valtyfield.com/spotify-profil/chicha/';
+const PANEL = `https://artists.spotify.com/c/tr/artist/${ARTIST.id}/profile/`;
+
+const KEY = 'valtyfield-chicha';
+const $ = id => document.getElementById(id);
+const all = q => document.querySelectorAll(q);
+const STEPS = [['basla'],['instagram','Instagram'],['basvuru','Başvuru'],['onay','Onay'],['davet','Davet'],['profil','Profil'],['tamam']];
+const IDS = STEPS.map(x => x[0]), SLOTS = STEPS.slice(1, 6);
+const NEXT = { basla: 'Başlayalım', instagram: 'Ekledim', basvuru: 'Gönderdim', onay: 'Panelim açıldı', davet: 'Davet ettim', profil: 'Ekledim, bitir' };
+const link = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const mail = (t, about) => `<a href="mailto:${LABEL.email}?subject=${encodeURIComponent('Chicha Spotify: ' + about)}">${t}</a>`;
+const OTHER = ['Burada yazmayan bir şey oldu', `Ekran görüntüsünü ${mail(LABEL.email, 'ekran görüntüsü')} adresine gönder, bakalım.`];
+
+const FAQ = {
+  basla: [
+    ['Hangi e-posta olduğunu bilmiyorum', `${link('https://www.spotify.com/account/overview/', 'Spotify hesap sayfanı')} aç, e-postan orada yazar.`],
+    ['Spotify hesabım yok', `${link('https://www.spotify.com/signup', 'Ücretsiz bir hesap aç')}, sonra o e-postayı buraya yaz.`],
+    ['Yarıda bırakırsam ne olur?', 'Aynı telefon ya da bilgisayardan bu linki yeniden aç, kaldığın yerden devam edersin.']],
+  instagram: [
+    ['E-postamın görünmesini istemiyorum', 'Yalnızca onay gelene kadar dursun, sonra sil. Spotify’ın formu bunu açıkça istediği için e-posta olmadan başvurun reddedilebilir.'],
+    OTHER],
+  basvuru: [
+    ['Form yerine başka bir sayfa açıldı', `Giriş yaptıktan sonra ${link('https://artists.spotify.com/c/tr/add-team/artist-search', 'formu doğrudan buradan aç')}. Seni 3. maddedeki ekrana götürür.`],
+    ['Kodu yapıştırdım, Chicha çıkmadı', 'Kutuda eski bir yazı kalmış olabilir. Sayfayı yenile, kodu yeniden kopyala ve boş kutuya tek başına yapıştır.'],
+    ['“Oturum açan hesap” benim değil', '“Oturumu kapat”a bas, kendi hesabınla gir ve bu adımı baştan yap. Profil, başvuruyu gönderen hesaba bağlanır.'],
+    ['Google ile giriş çalışmıyor', 'Bu sayfayı Instagram gibi bir uygulamanın içinden açtıysan olur. Linki kopyalayıp Safari ya da Chrome’da aç. <button class="lnk" type="button" data-copy="page">Linki kopyala</button>'],
+    ['Şifremi unuttum', `${link('https://www.spotify.com/password-reset/', 'Spotify’dan yeni şifre al')}, sonra buradan devam et.`],
+    ['Sayfa İngilizce açıldı', 'Spotify sayfasının en altındaki dil düğmesinden Türkçe’yi seç.'],
+    ['Profilin zaten alındığını yazıyor', `Yeniden başvurma. Bunu biz çözeceğiz, ekran görüntüsünü ${mail(LABEL.email, 'profil alınmış görünüyor')} adresine gönder.`],
+    OTHER],
+  onay: [
+    ['Ret e-postası geldi', 'E-postada yazan eksiği tamamla. Instagram biyografinde adının ve e-postanın durduğuna, hesabının herkese açık olduğuna bak. Sonra yukarıdaki karttan Başvuru’ya dönüp yeniden gönder.'],
+    ['Panel yerine yine başvuru sayfası çıkıyor', 'Farklı bir hesapla girmiş olabilirsin. Çıkış yap, başvuruyu gönderdiğin hesapla gir.'],
+    ['Bir haftadan uzun sürdü', `${mail(LABEL.email, 'başvuru bir haftayı geçti')} adresine haber ver, Spotify’a biz yazalım.`]],
+  davet: [
+    ['“No access”i değiştirmeden gönderdim', `Ekip üyeleri sayfasında ${LABEL.email} satırının sonundaki üç noktaya bas ve Spotify for Artists erişimini Düzenleyici yap.`],
+    ['Listede Chicha yok', 'Başvuruyu gönderdiğin hesapla girdiğinden emin ol. Panelin henüz açılmadıysa Onay adımına dön.'],
+    ['Telefonda düğmeleri göremiyorum', 'Bu linki bilgisayarda aç ve karttan Davet’i seç. <button class="lnk" type="button" data-copy="page">Linki kopyala</button>'],
+    OTHER],
+  profil: [
+    ['Fotoğrafım kabul edilmiyor', 'Dosya JPEG, PNG ya da GIF olmalı ve 20 MB’ı geçmemeli. Kenarları en az 750 piksel olsun.'],
+    ['Eski görsel hâlâ görünüyor', 'Yeni fotoğrafın aramada görünmesi 72 saati bulabilir.'],
+    OTHER],
+  tamam: []
+};
+
+const fresh = () => ({ v: 1, step: 'basla', done: {} });
+let s = fresh();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
+const day = (n = 0, from) => { const d = from ? new Date(from + 'T12:00') : new Date(); d.setDate(d.getDate() + n); return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(x => String(x).padStart(2, '0')).join('-'); };
+const okMail = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test((v || '').trim());
+
+function texts() {
+  const email = okMail(s.email) ? s.email.trim() : 'e-posta adresin';
+  const city = s.city?.trim(), genre = s.genre?.trim();
+  return {
+    email, page: PAGE, label: LABEL.email, ig: ARTIST.ig, uri: 'spotify:artist:' + ARTIST.id,
+    bio: `${ARTIST.name} | ${LABEL.name}\n“${ARTIST.song}” yayında\n${email}`,
+    about: (city || genre ? `${ARTIST.name}, ${city ? city + ' merkezli ' : ''}bir ${genre ? genre + ' sanatçısı' : 'sanatçı'}. İlk` : `${ARTIST.name}’nın ilk`) + ` single’ı “${ARTIST.song}”, ${ARTIST.date} tarihinde ${LABEL.name} etiketiyle yayımlandı.`
+  };
+}
+function copy(btn, text) {
+  const old = btn.dataset.o ||= btn.textContent;
+  const show = t => { btn.textContent = t; clearTimeout(btn.tm); btn.tm = setTimeout(() => btn.textContent = old, 1800); };
+  (navigator.clipboard?.writeText(text) ?? Promise.reject()).then(() => show('Kopyalandı')).catch(() => show('Basılı tutup kopyala'));
+}
+function live() {
+  const t = texts();
+  all('[data-t]').forEach(e => e.textContent = t[e.dataset.t]);
+  const n = s.sent ? Math.round((new Date(day() + 'T12:00') - new Date(s.sent + 'T12:00')) / 864e5) : 0;
+  $('days').textContent = n > 0 ? n + ' gün oldu' : 'Bugün gönderdin';
+  const from = day(3, s.sent), q = new URLSearchParams({ action: 'TEMPLATE', text: 'Spotify profilim açıldı mı?', dates: (from + '/' + day(1, from)).replaceAll('-', ''), details: 'Kontrol et ve kaldığın yerden devam et: ' + PAGE + '#onay' });
+  $('cal').href = 'https://calendar.google.com/calendar/render?' + q;
+  $('need').hidden = true;
+}
+function draw(focus) {
+  document.body.dataset.s = s.step;
+  all('[data-step]').forEach(e => e.hidden = e.dataset.step !== s.step);
+  $('slots').innerHTML = SLOTS.map(([id, t], i) => `<li><button type="button" data-go="${id}" class="${s.done[id] ? 'ok' : ''} ${id === s.step ? 'now' : ''}" ${id === s.step ? 'aria-current="step"' : ''} aria-label="${i + 1}. adım: ${t}${s.done[id] ? ', tamamlandı' : ''}"><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i>${t}</button></li>`).join('');
+  $('full').hidden = !SLOTS.every(([id]) => s.done[id]);
+  $('faq').innerHTML = FAQ[s.step].map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+  $('help').hidden = !FAQ[s.step].length;
+  $('helph').textContent = s.step === 'basla' ? 'Merak ettiklerin' : 'Ekranda farklı bir şey mi var?';
+  $('back').hidden = s.step === 'basla';
+  $('next').hidden = s.step === 'tamam';
+  $('next').textContent = NEXT[s.step] || '';
+  $('skip').hidden = s.step !== 'basvuru';
+  live();
+  if (focus) { scrollTo(0, 0); document.querySelector(`[data-step=${s.step}] h1`).focus({ preventScroll: true }); }
+}
+function goTo(id) {
+  if (!IDS.includes(id)) return;
+  s.step = id; save();
+  if (location.hash.slice(1) !== id) location.hash = id;
+  draw(true);
+}
+const fill = () => all('[data-k]').forEach(e => e.value = s[e.dataset.k] || '');
+
+document.addEventListener('input', e => { const k = e.target.dataset?.k; if (k) { s[k] = e.target.value; save(); live(); } });
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-copy]'), g = e.target.closest('[data-go]');
+  if (c) copy(c, texts()[c.dataset.copy]);
+  if (g) canOpen(g.dataset.go) ? goTo(g.dataset.go) : ask();
+});
+// Biyografi ve form örneği e-postayı kullanır. Sonraki adımlar başka bir cihazda e-posta yazılmadan da açılabilsin.
+const canOpen = id => okMail(s.email) || !['instagram', 'basvuru'].includes(id);
+function ask() {
+  if (s.step !== 'basla') goTo('basla');
+  $('need').textContent = s.email?.trim() ? 'E-posta adresinde bir eksik var, kontrol et.' : 'Önce Spotify hesabının e-postasını yaz.';
+  $('need').hidden = false; $('email').focus();
+}
+$('email').addEventListener('keydown', e => { if (e.key === 'Enter') $('next').click(); });
+$('back').onclick = () => goTo(IDS[IDS.indexOf(s.step) - 1]);
+$('next').onclick = () => {
+  if (s.step === 'basla' && !okMail(s.email)) return ask();
+  s.done[s.step] = 1;
+  if (s.step === 'basvuru') s.sent = day();
+  goTo(IDS[IDS.indexOf(s.step) + 1]);
+};
+$('skip').onclick = () => { s.done.basvuru = s.done.onay = 1; goTo('davet'); };
+let sure;
+$('reset').onclick = e => {
+  const b = e.currentTarget;
+  if (!sure) { b.textContent = 'Silmek için yeniden dokun'; sure = setTimeout(() => { sure = 0; b.textContent = 'Baştan başla'; }, 5000); return; }
+  clearTimeout(sure); sure = 0; b.textContent = 'Baştan başla'; s = fresh(); fill(); goTo('basla');
+};
+addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h !== s.step && IDS.includes(h)) canOpen(h) ? goTo(h) : goTo('basla'); });
+
+document.querySelector('[data-href=photo]').href = PANEL + 'edit-image';
+document.querySelector('[data-href=about]').href = PANEL + 'about';
+$('inapp').hidden = !/Instagram|FBAN|FBAV|musical_ly|TikTok|BytedanceWebview/i.test(navigator.userAgent);
+try { const o = JSON.parse(localStorage.getItem(KEY)); if (o?.v === 1) s = { ...fresh(), ...o }; } catch {}
+{ const h = location.hash.slice(1); if (IDS.includes(h)) s.step = h; if (!IDS.includes(s.step) || !canOpen(s.step)) s.step = 'basla'; }
+fill(); draw(false);
+}
+</script>
+</body>
+</html>
