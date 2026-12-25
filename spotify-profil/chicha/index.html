@@ -48,7 +48,7 @@ aside{background:var(--field);padding:0 24px}
 .who{padding:16px 18px 8px}
 .who b{display:block;font-weight:900;font-stretch:112%;line-height:1.02;font-size:42px}
 .who span{font-size:14px;color:#6d4a50}
-.slots{list-style:none;margin:0;padding:6px 10px 16px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
+.slots{list-style:none;margin:0;padding:6px 10px 16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
 .slots button{width:100%;min-height:60px;border:0;background:none;border-radius:12px;padding:6px 0;font-size:12px;line-height:1.2;color:#26070d;cursor:pointer;display:grid;justify-items:center;gap:4px}
 .slots i{width:28px;height:28px;border-radius:50%;border:2px dashed #b98e96;display:grid;place-items:center}
 .slots svg{width:16px;height:16px;opacity:0}
@@ -117,12 +117,7 @@ footer{margin-top:36px;font-size:14px;color:var(--soft)}
 .shot .bar{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .shot .pill{display:inline-block;border-radius:99px;padding:9px 18px;font-weight:700;background:#5a2cff;white-space:nowrap}
 .shot .pill.o{background:none;border:1px solid #999}
-.shot.w{background:#fff;color:#1b1b1b;border-color:#d5d5d5}
-.shot.w .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-top:1px solid #e2e2e2;font-weight:700}
-.shot.w .sel{border:1px solid #777;border-radius:4px;padding:8px 10px;white-space:nowrap}
-.shot.w .off{color:#777;font-weight:400}
 .hit{outline:3px solid var(--yellow);outline-offset:3px}
-.shot.w .hit{outline-color:#ff5b4a}
 
 @media(max-width:899px){
 body{display:block}
@@ -193,7 +188,7 @@ ol.do>li>p:first-child{padding:3px 0 0 44px;min-height:32px}
     <div class="when">
       <div><b>Bugün</b><span>Başvuruyu gönderirsin</span></div>
       <div><b>Birkaç gün</b><span>Spotify inceler, sen beklersin</span></div>
-      <div><b>Onay gelince</b><span>Bizi ekler, fotoğrafını ve biyografini koyarsın</span></div>
+      <div><b>Onay gelince</b><span>Fotoğrafını ve biyografini koyarsın</span></div>
     </div>
     <div class="f"><label for="email">Spotify hesabının e-postası</label><small>Müzik dinlediğin kişisel hesap. Yazdığın adres bu telefonda ya da bilgisayarda kalır, bize gelmez.</small>
       <input id="email" data-k="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="ornek@gmail.com"></div>
@@ -254,25 +249,6 @@ ol.do>li>p:first-child{padding:3px 0 0 44px;min-height:32px}
     </ol>
   </section>
 
-  <section data-step="davet" hidden>
-    <h1 tabindex="-1">Bizi ekibine ekle</h1>
-    <p>Kapak görselini, linklerini ve yeni şarkılarının Spotify editörlerine önerilmesini biz halledelim. Ekibin yöneticisi yine sen olursun. Bu adım bilgisayarda daha rahat.</p>
-    <a class="b go" href="https://manage.spotify.com/tr/teams" target="_blank" rel="noopener">Ekip sayfanı aç</a>
-    <ol class="do">
-      <li><p><b>Listede Chicha’ya, sonra “Davet Et”e bas</b></p>
-        <div class="shot w" aria-hidden="true"><div class="bar"><div class="t" style="margin:0">Ekip üyeleri</div><span class="pill hit" style="color:#fff">Davet Et</span></div></div></li>
-      <li><p><b>E-posta kutusuna bu adresi yapıştır, “İleri”ye bas</b></p>
-        <div class="copy"><span data-t="label"></span><button class="b" type="button" data-copy="label">Kopyala</button></div>
-        <p>Diğer alanlara dokunma.</p></li>
-      <li><p><b>“No access” yazan ilk kutuyu “Düzenleyici” yap</b></p>
-        <p class="warn">Bunu atlama. “No access” kalırsa davet işe yaramaz.</p>
-        <div class="shot w" aria-hidden="true"><div class="t">Uygulama erişim seviyelerini ayarla</div>
-          <div class="row"><span>Spotify for Artists</span><span class="sel hit">Düzenleyici ▾</span></div>
-          <div class="row off"><span>Spotify Assets</span><span class="sel">No access ▾</span></div></div></li>
-      <li><p><b>Sağ alttaki “Davet Et”e bas</b></p></li>
-    </ol>
-  </section>
-
   <section data-step="profil" hidden>
     <h1 tabindex="-1">Fotoğrafını ve biyografini ekle</h1>
     <h2>Fotoğraf</h2>
@@ -299,7 +275,7 @@ ol.do>li>p:first-child{padding:3px 0 0 44px;min-height:32px}
 
   <section data-step="tamam" hidden>
     <h1 tabindex="-1">Bitti, profil senin</h1>
-    <p>Davetin bize e-postayla gelir. Kapak görselini ve linklerini biz ekleriz, senin yapman gereken başka bir şey yok.</p>
+    <p>Kapak görselini ve linklerini biz ekleriz, senin yapman gereken başka bir şey yok.</p>
     <p>Dinlenme sayılarına Spotify for Artists uygulamasından ya da <a href="https://artists.spotify.com/" target="_blank" rel="noopener">artists.spotify.com</a> adresinden bakabilirsin. Instagram biyografindeki e-postanı artık silebilirsin.</p>
   </section>
 
@@ -329,9 +305,9 @@ const PANEL = `https://artists.spotify.com/c/tr/artist/${ARTIST.id}/profile/`;
 const KEY = 'valtyfield-chicha';
 const $ = id => document.getElementById(id);
 const all = q => document.querySelectorAll(q);
-const STEPS = [['basla'],['instagram','Instagram'],['basvuru','Başvuru'],['onay','Onay'],['davet','Davet'],['profil','Profil'],['tamam']];
-const IDS = STEPS.map(x => x[0]), SLOTS = STEPS.slice(1, 6);
-const NEXT = { basla: 'Başlayalım', instagram: 'Ekledim', basvuru: 'Gönderdim', onay: 'Panelim açıldı', davet: 'Davet ettim', profil: 'Ekledim, bitir' };
+const STEPS = [['basla'],['instagram','Instagram'],['basvuru','Başvuru'],['onay','Onay'],['profil','Profil'],['tamam']];
+const IDS = STEPS.map(x => x[0]), SLOTS = STEPS.slice(1, -1);
+const NEXT = { basla: 'Başlayalım', instagram: 'Ekledim', basvuru: 'Gönderdim', onay: 'Panelim açıldı', profil: 'Ekledim, bitir' };
 const link = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
 const mail = (t, about) => `<a href="mailto:${LABEL.email}?subject=${encodeURIComponent('Chicha Spotify: ' + about)}">${t}</a>`;
 const OTHER = ['Burada yazmayan bir şey oldu', `Ekran görüntüsünü ${mail(LABEL.email, 'ekran görüntüsü')} adresine gönder, bakalım.`];
@@ -357,11 +333,6 @@ const FAQ = {
     ['Ret e-postası geldi', 'E-postada yazan eksiği tamamla. Instagram biyografinde adının ve e-postanın durduğuna, hesabının herkese açık olduğuna bak. Sonra yukarıdaki karttan Başvuru’ya dönüp yeniden gönder.'],
     ['Panel yerine yine başvuru sayfası çıkıyor', 'Farklı bir hesapla girmiş olabilirsin. Çıkış yap, başvuruyu gönderdiğin hesapla gir.'],
     ['Bir haftadan uzun sürdü', `${mail(LABEL.email, 'başvuru bir haftayı geçti')} adresine haber ver, Spotify’a biz yazalım.`]],
-  davet: [
-    ['“No access”i değiştirmeden gönderdim', `Ekip üyeleri sayfasında ${LABEL.email} satırının sonundaki üç noktaya bas ve Spotify for Artists erişimini Düzenleyici yap.`],
-    ['Listede Chicha yok', 'Başvuruyu gönderdiğin hesapla girdiğinden emin ol. Panelin henüz açılmadıysa Onay adımına dön.'],
-    ['Telefonda düğmeleri göremiyorum', 'Bu linki bilgisayarda aç ve karttan Davet’i seç. <button class="lnk" type="button" data-copy="page">Linki kopyala</button>'],
-    OTHER],
   profil: [
     ['Fotoğrafım kabul edilmiyor', 'Dosya JPEG, PNG ya da GIF olmalı ve 20 MB’ı geçmemeli. Kenarları en az 750 piksel olsun.'],
     ['Eski görsel hâlâ görünüyor', 'Yeni fotoğrafın aramada görünmesi 72 saati bulabilir.'],
@@ -379,7 +350,7 @@ function texts() {
   const email = okMail(s.email) ? s.email.trim() : 'e-posta adresin';
   const city = s.city?.trim(), genre = s.genre?.trim();
   return {
-    email, page: PAGE, label: LABEL.email, ig: ARTIST.ig, uri: 'spotify:artist:' + ARTIST.id,
+    email, page: PAGE, ig: ARTIST.ig, uri: 'spotify:artist:' + ARTIST.id,
     bio: `${ARTIST.name} | ${LABEL.name}\n“${ARTIST.song}” yayında\n${email}`,
     about: (city || genre ? `${ARTIST.name}, ${city ? city + ' merkezli ' : ''}bir ${genre ? genre + ' sanatçısı' : 'sanatçı'}. İlk` : `${ARTIST.name}’nın ilk`) + ` single’ı “${ARTIST.song}”, ${ARTIST.date} tarihinde ${LABEL.name} etiketiyle yayımlandı.`
   };
@@ -456,7 +427,7 @@ $('next').onclick = () => {
   if (s.step === 'basvuru') s.sent = day();
   goTo(IDS[IDS.indexOf(s.step) + 1]);
 };
-$('skip').onclick = () => { s.done.basvuru = s.done.onay = 1; goTo('davet'); };
+$('skip').onclick = () => { s.done.basvuru = s.done.onay = 1; goTo('profil'); };
 let sure;
 $('reset').onclick = e => {
   const b = e.currentTarget;
@@ -469,7 +440,8 @@ document.querySelector('[data-href=photo]').href = PANEL + 'edit-image';
 document.querySelector('[data-href=about]').href = PANEL + 'about';
 $('inapp').hidden = !/Instagram|FBAN|FBAV|musical_ly|TikTok|BytedanceWebview/i.test(navigator.userAgent);
 try { const o = JSON.parse(localStorage.getItem(KEY)); if (o?.v === 1) s = { ...fresh(), ...o }; } catch {}
-{ const h = location.hash.slice(1); if (IDS.includes(h)) s.step = h; if (!IDS.includes(s.step) || !canOpen(s.step)) s.step = 'basla'; }
+// Davet adımı kaldırıldı. O adımda kalmış kayıtlar ve eski linkler Profil’den devam eder.
+{ const h = location.hash.slice(1); if (IDS.includes(h)) s.step = h; if (h === 'davet' || s.step === 'davet') s.step = 'profil'; if (!IDS.includes(s.step) || !canOpen(s.step)) s.step = 'basla'; }
 fill(); draw(false);
 }
 </script>
